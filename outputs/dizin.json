@@ -1,0 +1,23 @@
+{
+  "ders": {
+    "not.txt": {
+      "silindi": false,
+      "surumler": [
+        {
+          "ad": "not.txt",
+          "boyut": 7,
+          "hash": "7fdc9f4717c5fe66df286c700fab969b4d6209d03aa84624c5f8f58c17c9c058",
+          "tarih": "2026-12-29T18:12:57.624360+03:00",
+          "surum": 1
+        },
+        {
+          "ad": "not.txt",
+          "boyut": 13,
+          "hash": "e8c63587ea39ba188b199b833108013b29ea0543cc06cb80aeff38245be76a04",
+          "tarih": "2026-12-29T18:12:57.730980+03:00",
+          "surum": 2
+        }
+      ]
+    }
+  }
+}
