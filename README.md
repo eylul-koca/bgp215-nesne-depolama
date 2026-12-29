@@ -55,3 +55,9 @@ flowchart TD
 2. Dosya belleğe bütünüyle alınır.
 3. Çöp kutusu ve eski sürümler disk alanı tüketir.
 4. Yerel bir simülasyondur. Ağ, yetkilendirme ve yedekleme yoktur. Adlar küçük harfe dönüşür.
+
+## Otomatik testler
+
+Proje klasöründe `py test_depo.py` komutunu çalıştırın. Linux veya macOS üzerinde `python3 test_depo.py` kullanabilirsiniz.
+
+Üç test geçici klasörlerde çalışır. İlk test eski ve güncel sürümlerin içeriğini karşılaştırır. İkinci test silme, çöp kutusu ve geri alma işlemlerini denetler. Son test aynı boyuttaki farklı bir içeriğin indirilmesini engelleyen SHA-256 kontrolünü sınar. Başarılı çalıştırmada terminalde `OK` görünür.
